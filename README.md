@@ -4,9 +4,8 @@
 
 ## 🚀 Live Interactive Demo (No Install Required)
 
-Try CreatorRise directly in your browser via Appetize.io:
-
-**[Launch Live Interactive Demo on Appetize.io](https://appetize.io/app/b_dhvsk2yvsra7ypbtuex3rc2egi)**
+**Live Demo (Browser Emulator):** [Try CreatorRise on Appetize](https://appetize.io/app/b_dhvsk2yvsra7ypbtuex3rc2egi)  
+**Direct APK Download:** [v1.0.0 Release](https://github.com/Preetham292006/CreatorRise/releases/latest)
 
 ---
 
