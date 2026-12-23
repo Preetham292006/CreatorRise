@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">CreatorRise</string>
+    <string name="tagline">Learn. Create. Level Up.</string>
+    <string name="philosophy">Learn → Plan → Create → Publish → Analyse → Improve → Grow → Monetize</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_learn">Learn</string>
+    <string name="nav_academy">Academy</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_coach">AI Coach</string>
+    <string name="nav_community">Community</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Auth -->
+    <string name="login_title">Welcome Back</string>
+    <string name="login_subtitle">Sign in to continue your creator journey</string>
+    <string name="email_hint">Email address</string>
+    <string name="password_hint">Password</string>
+    <string name="name_hint">Full Name or Creator Handle</string>
+    <string name="login_button">Sign In</string>
+    <string name="register_button">Create Creator Account</string>
+    <string name="no_account">Don\'t have an account? Sign up</string>
+    <string name="already_have_account">Already have an account? Sign in</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="role_creator">Aspiring Creator / Learner</string>
+    <string name="role_mentor">Influencer / Expert Mentor</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_1_title">Zero to Creator Identity</string>
+    <string name="onboarding_1_desc">Structured roadmaps, real-world skills, and verified best practices tailored to your niche.</string>
+    <string name="onboarding_2_title">Context-Aware AI Coach</string>
+    <string name="onboarding_2_desc">Not a generic chatbot — a proactive mentor that tracks your milestones and analyzes retention.</string>
+    <string name="onboarding_3_title">Real Trends &amp; Expert Mentors</string>
+    <string name="onboarding_3_desc">Discover verified content patterns and book 1-on-1 consultations with experienced creators.</string>
+    <string name="btn_get_started">Get Started</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next">Next</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_finish">Complete DNA Assessment</string>
+
+    <!-- Creator DNA Assessment -->
+    <string name="dna_title">Creator DNA Assessment</string>
+    <string name="dna_subtitle">Let\'s personalize your growth roadmap and AI coach</string>
+    <string name="dna_step_1">Experience &amp; Comfort</string>
+    <string name="dna_step_2">Target Platforms</string>
+    <string name="dna_step_3">Your Niches &amp; Domains</string>
+    <string name="dna_step_4">Time &amp; Budget</string>
+    <string name="dna_step_5">Equipment &amp; Goals</string>
+
+    <!-- Dashboard -->
+    <string name="welcome_back">Welcome back,</string>
+    <string name="creator_score_title">Creator Progress Score</string>
+    <string name="dna_summary_title">Your Creator DNA</string>
+    <string name="today_milestone">Today\'s Roadmap Milestone</string>
+    <string name="quick_actions">Creator Actions</string>
+    <string name="action_write_script">Draft Script</string>
+    <string name="action_idea_gen">New Ideas</string>
+    <string name="action_ask_coach">Ask AI Coach</string>
+    <string name="action_explore_trends">Today\'s Trends</string>
+
+    <!-- States: Loading, Empty, Error -->
+    <string name="loading_text">Loading...</string>
+    <string name="empty_state_title">Nothing Here Yet</string>
+    <string name="empty_state_desc">Items and updates will appear here once available.</string>
+    <string name="error_state_title">Something Went Wrong</string>
+    <string name="error_state_desc">Unable to load data. Please check your connection or try again.</string>
+    <string name="btn_retry">Try Again</string>
+    <string name="btn_refresh">Refresh</string>
+
+    <!-- Profile -->
+    <string name="profile_title">Creator Profile</string>
+    <string name="profile_subtitle">Manage your identity, Creator DNA, and platforms</string>
+    <string name="profile_edit">Edit Profile</string>
+    <string name="profile_save">Save Changes</string>
+    <string name="profile_connected_platforms">Target Platforms</string>
+    <string name="profile_creator_dna">Creator DNA Configuration</string>
+    <string name="profile_account_settings">Account Settings</string>
+    <string name="profile_sign_out">Sign Out</string>
+</resources>

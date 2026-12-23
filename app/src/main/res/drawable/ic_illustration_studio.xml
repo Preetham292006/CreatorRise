@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Radial Glow -->
+    <path
+        android:pathData="M100,70 m-65,0 a65,65 0 1,0 130,0 a65,65 0 1,0 -130,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="75">
+                <item android:offset="0.0" android:color="#3537D5E8" />
+                <item android:offset="0.6" android:color="#1A7657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Studio Slate Body -->
+    <path
+        android:pathData="M55,60 L145,60 C149,60 152,63 152,67 L152,115 C152,119 149,122 145,122 L55,122 C51,122 48,119 48,115 L48,67 C48,63 51,60 55,60 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Clapper Top Bar (Angled) -->
+    <path
+        android:pathData="M48,58 L142,42 C146,41 150,44 151,48 L152,53 C153,57 150,61 146,62 L52,78 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="1.5" />
+
+    <!-- Clapper Stripes -->
+    <path
+        android:pathData="M70,54 L80,52 M98,49 L108,47 M126,44 L136,42"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="4" />
+
+    <!-- Slate Script Lines -->
+    <path
+        android:pathData="M60,78 L100,78 M60,90 L125,90 M60,102 L110,102"
+        android:strokeColor="#4E5B74"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Magic AI Wand & Glowing Idea Spark Over Slate -->
+    <path
+        android:pathData="M165,30 L130,70"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M165,30 L160,35"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- AI Spark Burst Top Right -->
+    <path
+        android:pathData="M168,26 C168,20 173,18 176,18 C173,18 168,16 168,10 C168,16 163,18 160,18 C163,18 168,20 168,26 Z"
+        android:fillColor="#FFB547" />
+
+    <path
+        android:pathData="M182,36 C182,33 184,32 186,32 C184,32 182,31 182,28 C182,31 180,32 178,32 C180,32 182,33 182,36 Z"
+        android:fillColor="#37D5E8" />
+</vector>

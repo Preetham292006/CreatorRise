@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M80,60 m-45,0 a45,45 0 1,0 90,0 a45,45 0 1,0 -90,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="80"
+                android:centerY="60"
+                android:gradientRadius="50">
+                <item android:offset="0.0" android:color="#2520C997" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Empty Graph Axes -->
+    <path
+        android:pathData="M40,35 L40,90 L125,90"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Dotted Anticipated Growth Curve -->
+    <path
+        android:pathData="M42,85 Q75,75 95,55 T120,38"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Circular "Add Video Performance" Badge in Center -->
+    <path
+        android:pathData="M80,60 m-16,0 a16,16 0 1,0 32,0 a16,16 0 1,0 -32,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="64"
+                android:startY="44"
+                android:endX="96"
+                android:endY="76">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Plus Icon Inside Badge -->
+    <path
+        android:pathData="M80,52 L80,68 M72,60 L88,60"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Target Stars -->
+    <path
+        android:pathData="M125,32 C125,29 128,28 130,28 C128,28 125,27 125,24 C125,27 122,28 120,28 C122,28 125,29 125,32 Z"
+        android:fillColor="#FFB547" />
+</vector>

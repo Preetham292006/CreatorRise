@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#3520C997" />
+                <item android:offset="0.5" android:color="#1A3988FF" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Analytics Board Canvas -->
+    <path
+        android:pathData="M45,40 L155,40 C160,40 164,44 164,49 L164,115 C164,120 160,124 155,124 L45,124 C40,124 36,120 36,115 L36,49 C36,44 40,40 45,40 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Horizontal Gridlines Inside Board -->
+    <path
+        android:pathData="M46,65 L154,65 M46,88 L154,88 M46,110 L154,110"
+        android:strokeColor="#232C42"
+        android:strokeWidth="1" />
+
+    <!-- Performance Bars -->
+    <!-- Bar 1 -->
+    <path
+        android:pathData="M55,110 L55,85"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <!-- Bar 2 -->
+    <path
+        android:pathData="M78,110 L78,72"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <!-- Bar 3 -->
+    <path
+        android:pathData="M101,110 L101,58"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+    <!-- Bar 4 (Breakthrough High) -->
+    <path
+        android:pathData="M124,110 L124,48"
+        android:strokeColor="#20C997"
+        android:strokeWidth="12"
+        android:strokeLineCap="round" />
+
+    <!-- Dynamic Growth Curve Above Bars -->
+    <path
+        android:pathData="M50,92 Q78,76 101,62 T145,42"
+        android:strokeColor="#FFB547"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Growth Star Target -->
+    <path
+        android:pathData="M148,36 C148,33 151,32 153,32 C151,32 148,31 148,28 C148,31 145,32 143,32 C145,32 148,33 148,36 Z"
+        android:fillColor="#FFB547" />
+
+    <!-- Floating Metric Pill Badge (Top Left) -->
+    <path
+        android:pathData="M25,28 L70,28 C74,28 77,31 77,35 C77,39 74,42 70,42 L25,42 C21,42 18,39 18,35 C18,31 21,28 25,28 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#20C997"
+        android:strokeWidth="1.5" />
+    <!-- Mini Arrow Up in Pill -->
+    <path
+        android:pathData="M26,37 L31,32 L36,37"
+        android:strokeColor="#20C997"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M42,35 L68,35"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="280dp"
+    android:height="160dp"
+    android:viewportWidth="280"
+    android:viewportHeight="160">
+
+    <!-- Ambient Glow Backdrop -->
+    <path
+        android:pathData="M30,80 C30,30 250,30 250,80 C250,130 30,130 30,80 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="140"
+                android:centerY="80"
+                android:gradientRadius="110"
+                android:startX="140"
+                android:startY="80">
+                <item android:offset="0.0" android:color="#357657F6" />
+                <item android:offset="0.6" android:color="#1A3988FF" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Main Screen / Content Tablet Slate -->
+    <path
+        android:pathData="M60,35 L220,35 C226,35 230,39 230,45 L230,125 C230,131 226,135 220,135 L60,135 C54,135 50,131 50,125 L50,45 C50,39 54,35 60,35 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Tablet Top Header Line -->
+    <path
+        android:pathData="M65,48 L105,48"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+    <!-- Rising Performance Bars Inside Screen -->
+    <path
+        android:pathData="M75,115 L75,95"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M95,115 L95,80"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M115,115 L115,65"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M135,115 L135,55"
+        android:strokeColor="#20C997"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+
+    <!-- Upward Trendline Curve -->
+    <path
+        android:pathData="M70,100 Q105,80 145,50 T210,42"
+        android:strokeColor="#FFB547"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Prominent Play / Level-Up Badge Floating Right -->
+    <path
+        android:pathData="M165,65 C165,54 174,45 185,45 C196,45 205,54 205,65 C205,76 196,85 185,85 C174,85 165,76 165,65 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="165"
+                android:startY="45"
+                android:endX="205"
+                android:endY="85">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="1.0" android:color="#3988FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Play Triangle Inside Badge -->
+    <path
+        android:pathData="M181,56 L192,65 L181,74 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- AI Spark Stars -->
+    <path
+        android:pathData="M240,40 C240,36 244,35 246,35 C244,35 240,34 240,30 C240,34 236,35 234,35 C236,35 240,36 240,40 Z"
+        android:fillColor="#37D5E8" />
+    <path
+        android:pathData="M40,65 C40,62 43,61 45,61 C43,61 40,60 40,57 C40,60 37,61 35,61 C37,61 40,62 40,65 Z"
+        android:fillColor="#FFB547" />
+    <path
+        android:pathData="M225,120 C225,118 227,117 228,117 C227,117 225,116 225,114 C225,116 223,117 222,117 C223,117 225,118 225,120 Z"
+        android:fillColor="#7657F6" />
+</vector>

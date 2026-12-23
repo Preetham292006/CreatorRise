@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Soft Base Shadow Under Delta Emblem -->
+    <path
+        android:pathData="M32,74 L54,34 L76,74 Z"
+        android:fillColor="#30000000" />
+
+    <!-- Left Wing / Growth Surge (Electric Purple to Vibrant Blue) -->
+    <path
+        android:pathData="M54,28 C53.2,28 52.4,28.5 52,29.3 L33.2,66.8 C32.4,68.4 33.6,70.2 35.4,70.2 L49,67.5 L54,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="32"
+                android:startY="70"
+                android:endX="54"
+                android:endY="28">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="1.0" android:color="#3988FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Wing / Creative Play Edge (Vibrant Blue to Cyan) -->
+    <path
+        android:pathData="M54,28 C54.8,28 55.6,28.5 56,29.3 L74.8,66.8 C75.6,68.4 74.4,70.2 72.6,70.2 L59,67.5 L54,44 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="28"
+                android:endX="76"
+                android:endY="70">
+                <item android:offset="0.0" android:color="#3988FF" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Upward Growth Core (Energy Prism) -->
+    <path
+        android:pathData="M54,36 L61,64 L54,60 L47,64 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="36"
+                android:endX="54"
+                android:endY="64">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="0.6" android:color="#E0F7FA" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Modern Play Indicator Core in Center -->
+    <path
+        android:pathData="M51.5,49 L58,53 L51.5,57 Z"
+        android:fillColor="#101426" />
+
+    <!-- AI Intelligence Spark (4-Point Star Top Right) -->
+    <path
+        android:pathData="M76,33 C76,30.5 78.5,30 80,30 C78.5,30 76,29.5 76,27 C76,29.5 73.5,30 72,30 C73.5,30 76,30.5 76,33 Z"
+        android:fillColor="#FFFFFF" />
+
+    <path
+        android:pathData="M76,33 C76,30.5 78.5,30 80,30 C78.5,30 76,29.5 76,27 C76,29.5 73.5,30 72,30 C73.5,30 76,30.5 76,33 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="76"
+                android:centerY="30"
+                android:gradientRadius="5"
+                android:startX="76"
+                android:startY="30">
+                <item android:offset="0.0" android:color="#FFFFFF" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Secondary Micro Spark -->
+    <path
+        android:pathData="M83,40 C83,38.5 84.5,38 85.5,38 C84.5,38 83,37.5 83,36 C83,37.5 81.5,38 80.5,38 C81.5,38 83,38.5 83,40 Z"
+        android:fillColor="#37D5E8" />
+
+    <!-- Subtle Grounding Base Arc -->
+    <path
+        android:pathData="M40,75 C48,78 60,78 68,75"
+        android:strokeColor="#4037D5E8"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+</vector>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/layout_empty_state"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="@dimen/spacing_xl">
+
+    <ImageView
+        android:id="@+id/iv_empty_icon"
+        android:layout_width="@dimen/icon_size_state"
+        android:layout_height="@dimen/icon_size_state"
+        android:contentDescription="@null"
+        android:src="@drawable/ic_empty_box"
+        app:tint="@color/text_muted" />
+
+    <TextView
+        android:id="@+id/tv_empty_title"
+        style="@style/TextAppearance.CreatorRise.Title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_md"
+        android:gravity="center"
+        android:text="@string/empty_state_title" />
+
+    <TextView
+        android:id="@+id/tv_empty_desc"
+        style="@style/TextAppearance.CreatorRise.BodyMuted"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_xs"
+        android:gravity="center"
+        android:text="@string/empty_state_desc" />
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_empty_action"
+        style="@style/Widget.CreatorRise.Button.Tonal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/spacing_lg"
+        android:text="@string/btn_refresh"
+        android:visibility="gone" />
+
+</LinearLayout>

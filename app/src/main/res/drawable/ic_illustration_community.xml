@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#353988FF" />
+                <item android:offset="0.6" android:color="#1A7657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Main Discussion Bubble (Center) -->
+    <path
+        android:pathData="M60,40 L140,40 C146,40 150,44 150,50 L150,85 C150,91 146,95 140,95 L110,95 L95,108 L98,95 L60,95 C54,95 50,91 50,85 L50,50 C50,44 54,40 60,40 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Collab Chat Lines Inside Main Bubble -->
+    <path
+        android:pathData="M65,58 L115,58 M65,72 L135,72 M65,84 L100,84"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Floating Heart Like Bubble (Top Right) -->
+    <path
+        android:pathData="M145,28 C145,22 150,18 156,18 C162,18 167,22 167,28 C167,35 156,42 156,42 C156,42 145,35 145,28 Z"
+        android:fillColor="#FF4D6D" />
+
+    <!-- Second Reply Bubble (Left Floating) -->
+    <path
+        android:pathData="M30,75 L65,75 C68,75 70,77 70,80 L70,98 C70,101 68,103 65,103 L52,103 L45,110 L47,103 L30,103 C27,103 25,101 25,98 L25,80 C25,77 27,75 30,75 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="1.5" />
+    <path
+        android:pathData="M34,88 L58,88"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+
+    <!-- Community Sparks -->
+    <path
+        android:pathData="M165,58 C165,55 168,54 170,54 C168,54 165,53 165,50 C165,53 162,54 160,54 C162,54 165,55 165,58 Z"
+        android:fillColor="#FFB547" />
+</vector>

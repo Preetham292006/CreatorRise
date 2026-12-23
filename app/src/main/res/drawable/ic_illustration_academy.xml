@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#357657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Diploma / Academy Book Base -->
+    <path
+        android:pathData="M50,90 Q100,105 150,90 L150,105 Q100,120 50,105 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Open Book Pages (Left & Right Wings) -->
+    <path
+        android:pathData="M50,88 Q100,102 100,60 Q100,102 150,88 L146,65 Q100,80 100,42 Q100,80 54,65 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="1.5" />
+
+    <!-- Central Glowing Play Diamond / Cap Peak -->
+    <path
+        android:pathData="M100,28 L132,45 L100,62 L68,45 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="68"
+                android:startY="28"
+                android:endX="132"
+                android:endY="62">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="1.0" android:color="#3988FF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Cap Tassel with Gold Accent -->
+    <path
+        android:pathData="M132,45 Q140,55 138,72"
+        android:strokeColor="#FFB547"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M138,72 C135,76 141,76 138,72"
+        android:strokeColor="#FFB547"
+        android:strokeWidth="4" />
+
+    <!-- Video Play Symbol on Crest -->
+    <path
+        android:pathData="M97,41 L106,46 L97,51 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Level-Up Milestone Stars -->
+    <path
+        android:pathData="M45,45 C45,42 48,41 50,41 C48,41 45,40 45,37 C45,40 42,41 40,41 C42,41 45,42 45,45 Z"
+        android:fillColor="#37D5E8" />
+    <path
+        android:pathData="M160,35 C160,33 162,32 164,32 C162,32 160,31 160,29 C160,31 158,32 156,32 C158,32 160,33 160,35 Z"
+        android:fillColor="#FFB547" />
+</vector>

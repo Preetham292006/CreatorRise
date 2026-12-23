@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#357657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Mentor (Left Avatar Silhouette) -->
+    <path
+        android:pathData="M55,60 C55,48 64,38 75,38 C86,38 95,48 95,60 C95,72 86,82 75,82 C64,82 55,72 55,60 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M48,110 C48,92 60,86 75,86 C90,86 102,92 102,110 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Rising Creator (Right Avatar Silhouette) -->
+    <path
+        android:pathData="M115,68 C115,58 123,50 133,50 C143,50 151,58 151,68 C151,78 143,86 133,86 C123,86 115,78 115,68 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="2" />
+    <path
+        android:pathData="M110,110 C110,95 120,90 133,90 C146,90 156,95 156,110 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Connection / Guidance Energy Arc Between Them -->
+    <path
+        android:pathData="M88,58 Q105,42 122,58"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- Verified Mentor Badge Over Head -->
+    <path
+        android:pathData="M88,40 C88,34 93,29 99,29 C105,29 110,34 110,40 C110,46 105,51 99,51 C93,51 88,46 88,40 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="88"
+                android:startY="29"
+                android:endX="110"
+                android:endY="51">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Checkmark Inside Badge -->
+    <path
+        android:pathData="M95,40 L98,43 L104,37"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- AI Coaching Sparks -->
+    <path
+        android:pathData="M165,42 C165,39 168,38 170,38 C168,38 165,37 165,34 C165,37 162,38 160,38 C162,38 165,39 165,42 Z"
+        android:fillColor="#FFB547" />
+</vector>

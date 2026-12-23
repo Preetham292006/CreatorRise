@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#3537D5E8" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Studio Ring Light (Backdrop) -->
+    <path
+        android:pathData="M135,50 m-28,0 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="6" />
+
+    <!-- Mirrorless Camera Body (Center-Left) -->
+    <path
+        android:pathData="M50,60 L115,60 C119,60 122,63 122,67 L122,105 C122,109 119,112 115,112 L50,112 C46,112 43,109 43,105 L43,67 C43,63 46,60 50,60 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- Camera Top Viewfinder / Flash Mound -->
+    <path
+        android:pathData="M70,52 L95,52 L91,60 L74,60 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="1.5" />
+
+    <!-- Camera Lens Barrel (Outer & Inner Ring) -->
+    <path
+        android:pathData="M82,86 m-20,0 a20,20 0 1,0 40,0 a20,20 0 1,0 -40,0"
+        android:fillColor="#101426"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="3" />
+    <path
+        android:pathData="M82,86 m-12,0 a12,12 0 1,0 24,0 a12,12 0 1,0 -24,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="82"
+                android:centerY="86"
+                android:gradientRadius="12">
+                <item android:offset="0.0" android:color="#37D5E8" />
+                <item android:offset="0.7" android:color="#3988FF" />
+                <item android:offset="1.0" android:color="#101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Studio Microphone (Right Foreground) -->
+    <path
+        android:pathData="M135,80 L145,80 C148,80 150,83 150,86 L150,105 C150,108 148,111 145,111 L135,111 C132,111 130,108 130,105 L130,86 C130,83 132,80 135,80 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#20C997"
+        android:strokeWidth="1.5" />
+    <!-- Mic Stand -->
+    <path
+        android:pathData="M140,111 L140,125 M130,125 L150,125"
+        android:strokeColor="#4E5B74"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+
+    <!-- AI Recommendation Star (Top Left) -->
+    <path
+        android:pathData="M38,40 C38,37 41,36 43,36 C41,36 38,35 38,32 C38,35 35,36 33,36 C35,36 38,37 38,40 Z"
+        android:fillColor="#FFB547" />
+</vector>

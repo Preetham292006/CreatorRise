@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="160dp"
+    android:height="120dp"
+    android:viewportWidth="160"
+    android:viewportHeight="120">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M80,60 m-45,0 a45,45 0 1,0 90,0 a45,45 0 1,0 -90,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="80"
+                android:centerY="60"
+                android:gradientRadius="50">
+                <item android:offset="0.0" android:color="#257657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Empty Folder / Canvas Back -->
+    <path
+        android:pathData="M40,42 L65,42 L72,50 L120,50 C124,50 126,52 126,56 L126,95 C126,99 124,101 120,101 L40,101 C36,101 34,99 34,95 L34,48 C34,44 36,42 40,42 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="1.8" />
+
+    <!-- Empty Folder Front Flap -->
+    <path
+        android:pathData="M34,60 L126,60 L118,98 C117,100 115,102 112,102 L48,102 C45,102 43,100 42,98 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#3988FF"
+        android:strokeWidth="1.5" />
+
+    <!-- Sparkling Magnifying Glass / Search Beam Over Folder -->
+    <path
+        android:pathData="M95,50 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0"
+        android:fillColor="#1B2035"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="2.5" />
+    <path
+        android:pathData="M105,60 L118,73"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round" />
+
+    <!-- Sparkles -->
+    <path
+        android:pathData="M95,50 C95,47 98,46 100,46 C98,46 95,45 95,42 C95,45 92,46 90,46 C92,46 95,47 95,50 Z"
+        android:fillColor="#FFB547" />
+    <path
+        android:pathData="M48,32 C48,29 51,28 53,28 C51,28 48,27 48,24 C48,27 45,28 43,28 C45,28 48,29 48,32 Z"
+        android:fillColor="#7657F6" />
+</vector>

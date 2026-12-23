@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#357657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Coach Head Silhouette / Smart Pod -->
+    <path
+        android:pathData="M65,95 C65,72 80,55 100,55 C120,55 135,72 135,95 L135,105 C135,115 125,122 115,122 L85,122 C75,122 65,115 65,105 Z"
+        android:fillColor="#1B2035"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="2" />
+
+    <!-- AI Visor / Glowing Neural Eyes Band -->
+    <path
+        android:pathData="M78,80 L122,80 C126,80 128,83 128,87 C128,91 126,94 122,94 L78,94 C74,94 72,91 72,87 C72,83 74,80 78,80 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="72"
+                android:startY="87"
+                android:endX="128"
+                android:endY="87">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="0.5" android:color="#3988FF" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Floating Speech / Strategy Bubble (Top-Right) -->
+    <path
+        android:pathData="M110,25 L165,25 C171,25 175,29 175,35 L175,60 C175,66 171,70 165,70 L135,70 L122,80 L126,70 L110,70 C104,70 100,66 100,60 L100,35 C100,29 104,25 110,25 Z"
+        android:fillColor="#242C48"
+        android:strokeColor="#7657F6"
+        android:strokeWidth="1.5" />
+
+    <!-- Growth Graph Inside Speech Bubble -->
+    <path
+        android:pathData="M112,56 L124,48 L138,52 L158,36"
+        android:strokeColor="#20C997"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Neural Antenna / Spark Center Top -->
+    <path
+        android:pathData="M100,55 L100,42"
+        android:strokeColor="#37D5E8"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M100,38 C98,38 97,39 97,40 C97,41 98,42 100,42 C102,42 103,41 103,40 C103,39 102,38 100,38 Z"
+        android:fillColor="#37D5E8" />
+
+    <!-- Sparks -->
+    <path
+        android:pathData="M48,48 C48,45 50,44 52,44 C50,44 48,43 48,40 C48,43 46,44 44,44 C46,44 48,45 48,48 Z"
+        android:fillColor="#FFB547" />
+</vector>

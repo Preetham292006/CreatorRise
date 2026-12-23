@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- =================================================================== -->
+    <!-- CREATORRISE STARTUP DESIGN SYSTEM PALETTE                           -->
+    <!-- =================================================================== -->
+
+    <!-- Primary Brand Identity (Electric Purple & Vibrant Blue) -->
+    <color name="primary">#7657F6</color>
+    <color name="primary_dark">#5A3AE0</color>
+    <color name="primary_light">#9A82FA</color>
+    <color name="primary_container">#251D45</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="electric_purple">#7657F6</color>
+    <color name="vibrant_blue">#3988FF</color>
+    <color name="cyan">#37D5E8</color>
+    <color name="deep_navy">#101426</color>
+    <color name="dark_surface">#1B2035</color>
+    <color name="soft_white">#F7F8FC</color>
+
+    <!-- Accent Highlights -->
+    <color name="accent_coral">#FF5364</color>
+    <color name="accent_cyan">#37D5E8</color>
+    <color name="accent_blue">#3988FF</color>
+    <color name="accent_gold">#FFB547</color>
+    <color name="accent_green">#20C997</color>
+
+    <!-- Semantic Status Indicators -->
+    <color name="success">#20C997</color>
+    <color name="success_container">#0F382B</color>
+    <color name="warning">#FFB547</color>
+    <color name="warning_container">#3D2D10</color>
+    <color name="error">#FF4D6D</color>
+    <color name="error_container">#3D121B</color>
+    <color name="info">#37D5E8</color>
+
+    <!-- Backgrounds & Surfaces (Deep Navy & Dark Surface System) -->
+    <color name="background_canvas">#101426</color>
+    <color name="surface_dark">#1B2035</color>
+    <color name="card_surface">#1E253D</color>
+    <color name="card_surface_elevated">#242C48</color>
+    <color name="card_stroke">#2C3658</color>
+    <color name="card_stroke_active">#7657F6</color>
+
+    <!-- Input & Controls -->
+    <color name="input_background">#161B2E</color>
+    <color name="input_stroke">#2E3A5A</color>
+    <color name="chip_background">#1E263E</color>
+    <color name="chip_stroke">#2E3A5A</color>
+    <color name="divider">#232B44</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#F7F8FC</color>
+    <color name="text_secondary">#9EABC0</color>
+    <color name="text_muted">#687690</color>
+    <color name="text_hint">#4E5B74</color>
+
+    <!-- Navigation & Overlays -->
+    <color name="nav_bar_bg">#12162A</color>
+    <color name="nav_item_selected">#7657F6</color>
+    <color name="nav_item_unselected">#687690</color>
+    <color name="overlay_scrim">#90101426</color>
+
+    <!-- Base -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>

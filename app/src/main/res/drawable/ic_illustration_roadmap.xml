@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="200dp"
+    android:height="140dp"
+    android:viewportWidth="200"
+    android:viewportHeight="140">
+
+    <!-- Ambient Glow -->
+    <path
+        android:pathData="M100,70 m-60,0 a60,60 0 1,0 120,0 a60,60 0 1,0 -120,0">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="100"
+                android:centerY="70"
+                android:gradientRadius="70">
+                <item android:offset="0.0" android:color="#35FFB547" />
+                <item android:offset="0.6" android:color="#207657F6" />
+                <item android:offset="1.0" android:color="#00101426" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Winding Roadmap Path Base -->
+    <path
+        android:pathData="M40,118 Q75,115 85,92 T125,65 T155,38"
+        android:strokeColor="#2E3A5A"
+        android:strokeWidth="10"
+        android:strokeLineCap="round" />
+
+    <!-- Active Gradient Stroke Along Path -->
+    <path
+        android:pathData="M40,118 Q75,115 85,92 T125,65 T155,38"
+        android:strokeWidth="4"
+        android:strokeLineCap="round">
+        <aapt:attr name="android:strokeColor">
+            <gradient
+                android:type="linear"
+                android:startX="40"
+                android:startY="118"
+                android:endX="155"
+                android:endY="38">
+                <item android:offset="0.0" android:color="#7657F6" />
+                <item android:offset="0.5" android:color="#3988FF" />
+                <item android:offset="1.0" android:color="#37D5E8" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Milestone 1 Marker (0 to 1K) -->
+    <path
+        android:pathData="M52,116 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:fillColor="#20C997" />
+    <path
+        android:pathData="M49,116 L51,118 L55,114"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Milestone 2 Marker (1K to 10K) -->
+    <path
+        android:pathData="M95,83 m-7,0 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0"
+        android:fillColor="#3988FF" />
+    <path
+        android:pathData="M92,83 L94,85 L98,81"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Final Level 100K Flag / Trophy Star (Top Right) -->
+    <path
+        android:pathData="M152,40 L152,18 M152,18 L170,26 L152,34 Z"
+        android:fillColor="#FFB547"
+        android:strokeColor="#FFB547"
+        android:strokeWidth="1.5"
+        android:strokeLineJoin="round" />
+
+    <!-- Grand Trophy Sparkle (Top Right) -->
+    <path
+        android:pathData="M178,16 C178,13 181,12 183,12 C181,12 178,11 178,8 C178,11 175,12 173,12 C175,12 178,13 178,16 Z"
+        android:fillColor="#FFB547" />
+</vector>

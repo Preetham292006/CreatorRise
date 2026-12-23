@@ -1,0 +1,38 @@
+# Android / Gradle / IDE
+*.iml
+.gradle/
+.idea/
+build/
+app/build/
+local.properties
+*.keystore
+*.jks
+
+# Binaries & Large Packages
+*.apk
+*.aab
+*.zip
+
+# Milestone & Review Packages / Backups
+backup/
+CreatorRise_Final_Submission_Package/
+ChatGPT_Review_Package*/
+CreatorRise_Milestone_*/
+
+# Backend & Environment / Secrets
+.env
+.env.*
+backend/.env
+backend/node_modules/
+backend/__pycache__/
+backend/*.pyc
+backend/venv/
+backend/.venv/
+node_modules/
+*.log
+
+# Nested Python bytecode & SQLite / OS
+**/__pycache__/
+**/*.pyc
+*.sqlite3
+.DS_Store

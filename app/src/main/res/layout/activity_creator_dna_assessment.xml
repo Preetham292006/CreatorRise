@@ -1,0 +1,1332 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_assessment_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background_canvas">
+
+    <!-- Top Header -->
+    <LinearLayout
+        android:id="@+id/layout_header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="@dimen/screen_padding_horizontal"
+        android:paddingTop="16dp"
+        android:paddingBottom="12dp"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageButton
+                android:id="@+id/btn_step_back_icon"
+                android:layout_width="@dimen/min_touch_target"
+                android:layout_height="@dimen/min_touch_target"
+                android:background="?android:attr/selectableItemBackgroundBorderless"
+                android:contentDescription="Back"
+                android:src="@drawable/ic_arrow_back"
+                android:visibility="gone"
+                app:tint="@color/text_primary" />
+
+            <TextView
+                android:id="@+id/tv_step_counter"
+                style="@style/TextAppearance.CreatorRise.Badge"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="STEP 1 OF 5" />
+
+            <TextView
+                android:id="@+id/tv_draft_saved_badge"
+                style="@style/TextAppearance.CreatorRise.Caption"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Draft Saved"
+                android:textColor="@color/success"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <ProgressBar
+            android:id="@+id/pb_assessment"
+            style="?android:attr/progressBarStyleHorizontal"
+            android:layout_width="match_parent"
+            android:layout_height="6dp"
+            android:layout_marginTop="8dp"
+            android:max="5"
+            android:progress="1"
+            android:progressBackgroundTint="@color/card_stroke"
+            android:progressTint="@color/primary" />
+
+        <TextView
+            android:id="@+id/tv_step_title"
+            style="@style/TextAppearance.CreatorRise.Headline"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Creator Background" />
+
+        <TextView
+            android:id="@+id/tv_step_desc"
+            style="@style/TextAppearance.CreatorRise.BodyMuted"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Help us personalize your roadmap and context-aware AI coach." />
+    </LinearLayout>
+
+    <!-- Content Steps Flipper -->
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scroll_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintBottom_toTopOf="@id/layout_footer"
+        app:layout_constraintTop_toBottomOf="@id/layout_header">
+
+        <ViewFlipper
+            android:id="@+id/vf_steps"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/screen_padding_horizontal"
+            android:paddingBottom="24dp">
+
+            <!-- ======================================================== -->
+            <!-- STEP 1: CREATOR BACKGROUND                                -->
+            <!-- ======================================================== -->
+            <LinearLayout
+                android:id="@+id/step_view_background"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="What is your current experience level?" />
+
+                <RadioGroup
+                    android:id="@+id/rg_experience"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_exp_beginner"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:padding="8dp"
+                        android:text="Complete Beginner (Never created or posted content)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_exp_struggling"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:padding="8dp"
+                        android:text="Struggling Creator (Have accounts, but low views &amp; inconsistent)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_exp_growing"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:padding="8dp"
+                        android:text="Growing Creator (Consistent posts, looking to scale &amp; monetize)"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Previously Created Content -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Have you ever published online content before?" />
+
+                <RadioGroup
+                    android:id="@+id/rg_has_created"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_created_no"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:checked="true"
+                        android:text="No, brand new"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_created_yes"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Yes, I have"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Experience Duration -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="How long have you been exploring content creation?" />
+
+                <RadioGroup
+                    android:id="@+id/rg_duration"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_duration_none"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Just starting today (0 months)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_duration_6m"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Less than 6 months"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_duration_1y"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="6 months to 1 year"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_duration_2y_plus"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="More than 1 year"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Current Challenges -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="What are your biggest current challenges?" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Select all that apply:" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cg_challenges"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_consistency"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Consistency &amp; Routine" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_ideas"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Idea Generation &amp; Niche" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_camera"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Camera Shyness &amp; Speaking" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_editing"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Video Editing Pacing" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_scripting"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Scripting &amp; 3s Hooks" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_growth"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Audience Growth &amp; Algorithm" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_challenge_monetize"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Monetization Strategy" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Confidence Level -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Current creator confidence level:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_confidence"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+
+                    <RadioButton
+                        android:id="@+id/rb_confidence_low"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="Low"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_confidence_medium"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:checked="true"
+                        android:text="Medium"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_confidence_high"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="High"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+            </LinearLayout>
+
+            <!-- ======================================================== -->
+            <!-- STEP 2: CREATOR INTERESTS AND DOMAINS (32 Niches)         -->
+            <!-- ======================================================== -->
+            <LinearLayout
+                android:id="@+id/step_view_domains"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Search &amp; Filter 32 Creator Domains" />
+
+                <!-- Search Input Field -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_domain_search"
+                    style="@style/Widget.CreatorRise.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:hint="Search domains (e.g. Tech, Finance, Gaming, Dance)...">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_domain_search"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Primary Domain Picker -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Select ONE Primary Domain (Required):" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="This sets your baseline curriculum and AI coach persona." />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cg_primary_domain"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    app:singleSelection="true" />
+
+                <!-- Secondary Domains Picker -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Select Secondary Domains (Optional crossover niches):" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Pick additional niches to blend into your content style." />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cg_secondary_domains"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp" />
+
+                <ProgressBar
+                    android:id="@+id/pb_domains_loading"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="16dp"
+                    android:indeterminateTint="@color/primary"
+                    android:visibility="gone" />
+
+            </LinearLayout>
+
+            <!-- ======================================================== -->
+            <!-- STEP 3: TARGET PLATFORMS & HANDLES                        -->
+            <!-- ======================================================== -->
+            <LinearLayout
+                android:id="@+id/step_view_platforms"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Target Publishing Platforms" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Select all platforms you want to build presence on:" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cg_platforms"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_plat_youtube"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="YouTube" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_plat_instagram"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Instagram" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_plat_facebook"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Facebook" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_plat_linkedin"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="LinkedIn" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_plat_twitter"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Twitter / X" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_plat_podcast"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Spotify / Podcasts" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Platform Handles Optional Input -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="Existing Social Handles (Optional)" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="We never ask for your passwords. OAuth connection is supported separately." />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_yt_handle"
+                    style="@style/Widget.CreatorRise.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:hint="YouTube Channel Handle (e.g. @yourchannel)">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_yt_handle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_ig_handle"
+                    style="@style/Widget.CreatorRise.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Instagram Username (e.g. @yourhandle)">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_ig_handle"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_other_handles"
+                    style="@style/Widget.CreatorRise.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:hint="Other Handles (e.g. X: @handle, LinkedIn: /in/handle)">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_other_handles"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+            </LinearLayout>
+
+            <!-- ======================================================== -->
+            <!-- STEP 4: EQUIPMENT & BUDGET IN INR                         -->
+            <!-- ======================================================== -->
+            <LinearLayout
+                android:id="@+id/step_view_equipment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Available Camera / Video Device:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_camera_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_cam_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Smartphone Camera (iPhone / Android) — 100% fine to start!"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_cam_dslr"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Mirrorless / DSLR Dedicated Camera"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_cam_webcam"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Webcam (HD / 4K)"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Microphone -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Microphone / Audio Setup:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_mic_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_mic_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Phone internal microphone / wired earphones"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_mic_lav"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Collar / Lavalier Microphone (Boya / wireless)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_mic_usb"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="USB Condenser / Studio Mic (Blue Yeti / Rode)"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Lighting -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Lighting Setup:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_lighting_type"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_light_natural"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Natural window light (Zero cost &amp; beautiful)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_light_ring"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Ring light / LED panel"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_light_softbox"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Key light with softbox / Studio light kit"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Editing Device -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp"
+                    android:text="Editing Machine:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_editing_device"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_edit_phone"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Smartphone (CapCut / VN / InShot)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_edit_pc"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Windows Laptop / PC (Premiere / DaVinci)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_edit_mac"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Mac / MacBook (Final Cut Pro / DaVinci)"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Equipment Budget in INR -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Equipment Budget (in INR):" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="We will tailor your gear upgrades strictly to this budget." />
+
+                <RadioGroup
+                    android:id="@+id/rg_budget_inr"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_budget_0"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="₹0 (Smartphone only, no extra spend)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_budget_5k"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="₹2,000 – ₹5,000 (Mic &amp; basic tripod)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_budget_15k"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="₹10,000 – ₹15,000 (Mic + Key Light + Tripod)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_budget_50k"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="₹50,000+ (Semi-pro studio gear)"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+            </LinearLayout>
+
+            <!-- ======================================================== -->
+            <!-- STEP 5: GOALS, LANGUAGES, CAMERA COMFORT & AMBITIONS      -->
+            <!-- ======================================================== -->
+            <LinearLayout
+                android:id="@+id/step_view_goals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="What is your primary creator goal?" />
+
+                <RadioGroup
+                    android:id="@+id/rg_primary_goal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_goal_audience"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Build an engaged, loyal audience"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_goal_monetize"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Earn full-time creator income &amp; brand sponsorships"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_goal_storytelling"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Master visual storytelling &amp; video craft"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_goal_brand"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Build a strong personal authority &amp; career brand"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Camera Comfort -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Camera Comfort &amp; Presentation Style:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_camera_comfort"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_comfort_confident"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Confident on camera / Ready to speak"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_comfort_moderate"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Moderate (A little nervous, want coaching)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_comfort_shy"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Camera-shy (Prefer practicing before showing face)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_comfort_faceless"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="100% Faceless / Voiceover / Screen-recording only"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Content Languages -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Preferred Content Languages:" />
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/cg_languages"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_lang_en"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="English" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_lang_hi"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="Hindi" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_lang_hinglish"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Hinglish" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_lang_ta"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Tamil" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_lang_te"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Telugu" />
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/chip_lang_bn"
+                        style="@style/Widget.Material3.Chip.Filter"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Bengali" />
+                </com.google.android.material.chip.ChipGroup>
+
+                <!-- Daily Hours -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Available Time Commitment:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_time_commitment"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_time_1h"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 hour / day (Part-time / Side project)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_time_2h"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="2–3 hours / day (Focused creator track)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_time_4h"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="4+ hours / day (Full-time creator ambition)"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Publishing Frequency -->
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:text="Target Publishing Frequency:" />
+
+                <RadioGroup
+                    android:id="@+id/rg_publishing_freq"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp">
+
+                    <RadioButton
+                        android:id="@+id/rb_freq_daily"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Daily (Shorts / Reels)"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_freq_3w"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:checked="true"
+                        android:text="2–3 videos per week"
+                        android:textColor="@color/text_primary" />
+
+                    <RadioButton
+                        android:id="@+id/rb_freq_1w"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="1 deep-dive video per week"
+                        android:textColor="@color/text_primary" />
+                </RadioGroup>
+
+                <!-- Short-term Ambition -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_short_ambition"
+                    style="@style/Widget.CreatorRise.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:hint="30-Day Goal (e.g. Publish first 10 videos consistently)">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_short_ambition"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:text="Publish first 10 videos consistently"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <!-- Long-term Ambition -->
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/til_long_ambition"
+                    style="@style/Widget.CreatorRise.TextInputLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:hint="1-Year Ambition (e.g. Reach 100K subscribers &amp; monetize)">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/et_long_ambition"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:inputType="text"
+                        android:text="Reach 100K subscribers &amp; build sustainable income"
+                        android:textColor="@color/text_primary" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+            </LinearLayout>
+
+            <!-- ======================================================== -->
+            <!-- STEP 6: SUMMARY & EDIT REVIEW BEFORE SUBMISSION           -->
+            <!-- ======================================================== -->
+            <LinearLayout
+                android:id="@+id/step_view_summary"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.Title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:text="Your Creator DNA Blueprint" />
+
+                <TextView
+                    style="@style/TextAppearance.CreatorRise.BodyMuted"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Review your personalized assessment before finalizing. You can edit any section at any time." />
+
+                <!-- Summary Card 1: Creator Background -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.CreatorRise.Card.Elevated"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/card_padding">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/TextAppearance.CreatorRise.Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="1. Creator Background"
+                                android:textSize="15sp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_edit_section_1"
+                                style="@style/Widget.CreatorRise.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Edit" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tv_sum_background"
+                            style="@style/TextAppearance.CreatorRise.BodyMuted"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:lineSpacingExtra="3dp"
+                            android:text="• Experience: Beginner\n• Created Content: No\n• Duration: None\n• Confidence: Medium" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Summary Card 2: Creator Niches & Domains -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.CreatorRise.Card.Elevated"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/card_padding">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/TextAppearance.CreatorRise.Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="2. Primary &amp; Secondary Niches"
+                                android:textSize="15sp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_edit_section_domain"
+                                style="@style/Widget.CreatorRise.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Edit" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tv_sum_niches"
+                            style="@style/TextAppearance.CreatorRise.BodyMuted"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:lineSpacingExtra="3dp"
+                            android:text="• Primary Domain: Technology &amp; Gadgets\n• Secondary Domains: None" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Summary Card 2: Platforms & Handles -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.CreatorRise.Card.Elevated"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/card_padding">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/TextAppearance.CreatorRise.Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="3. Target Platforms &amp; Handles"
+                                android:textSize="15sp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_edit_section_2"
+                                style="@style/Widget.CreatorRise.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Edit" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tv_sum_platforms"
+                            style="@style/TextAppearance.CreatorRise.BodyMuted"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:lineSpacingExtra="3dp"
+                            android:text="• Platforms: YouTube, Instagram\n• Handles: None provided" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Summary Card 3: Equipment & Budget in INR -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.CreatorRise.Card.Elevated"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/card_padding">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/TextAppearance.CreatorRise.Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="4. Equipment &amp; Budget (INR)"
+                                android:textSize="15sp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_edit_section_3"
+                                style="@style/Widget.CreatorRise.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Edit" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tv_sum_equipment"
+                            style="@style/TextAppearance.CreatorRise.BodyMuted"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:lineSpacingExtra="3dp"
+                            android:text="• Gear: Smartphone + Natural Light\n• Equipment Budget: ₹0" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+                <!-- Summary Card 4: Goals, Comfort & Schedule -->
+                <com.google.android.material.card.MaterialCardView
+                    style="@style/Widget.CreatorRise.Card.Elevated"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="vertical"
+                        android:padding="@dimen/card_padding">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:gravity="center_vertical"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                style="@style/TextAppearance.CreatorRise.Title"
+                                android:layout_width="0dp"
+                                android:layout_height="wrap_content"
+                                android:layout_weight="1"
+                                android:text="5. Goals &amp; Schedule"
+                                android:textSize="15sp" />
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/btn_edit_section_4"
+                                style="@style/Widget.CreatorRise.Button.Text"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Edit" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/tv_sum_goals"
+                            style="@style/TextAppearance.CreatorRise.BodyMuted"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="4dp"
+                            android:lineSpacingExtra="3dp"
+                            android:text="• Primary Goal: Build Audience\n• Camera: Confident\n• Languages: English, Hindi\n• Time: 2 hrs/day" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+
+            </LinearLayout>
+
+        </ViewFlipper>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- Bottom Action Footer -->
+    <LinearLayout
+        android:id="@+id/layout_footer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/surface_dark"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="@dimen/screen_padding_horizontal"
+        android:paddingVertical="14dp"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_step_back"
+            style="@style/Widget.CreatorRise.Button.Outlined"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="12dp"
+            android:text="Back"
+            android:visibility="gone" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_step_next"
+            style="@style/Widget.CreatorRise.Button.Primary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Continue" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

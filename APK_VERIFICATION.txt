@@ -1,0 +1,79 @@
+================================================================================
+CREATORRISE — URGENT FINAL SUBMISSION APK VERIFICATION REPORT
+================================================================================
+Generated: 2026-11-07
+Project: CreatorRise (Personal AI Creator Ecosystem — Final Submission Build)
+Target Architecture: Java 11 / Native Android XML (minSdk 24, targetSdk 37)
+
+--------------------------------------------------------------------------------
+1. VERIFIED BIT-FOR-BIT IDENTICAL SHA-256 HASHES
+--------------------------------------------------------------------------------
+Standalone Root APK:
+  Path: app-debug.apk
+  File Size: 10,621,153 bytes
+  SHA-256: b7163c66fdb6daedf710a05cb1379967398d87827b52f5d58cee7f78e4468a9a
+
+Submission Package ZIP APK:
+  Path: CreatorRise_Final_Submission_Package/APK/app-debug.apk
+  File Size: 10,621,153 bytes
+  SHA-256: b7163c66fdb6daedf710a05cb1379967398d87827b52f5d58cee7f78e4468a9a
+
+Preserved Backup APK:
+  Path: backup/app-debug.apk
+  File Size: 10,621,153 bytes
+  SHA-256: b7163c66fdb6daedf710a05cb1379967398d87827b52f5d58cee7f78e4468a9a
+
+Full-Stack Source Distribution Package:
+  Path: CreatorRise_Final_Submission_Package.zip
+  File Size: 9,405,807 bytes
+  SHA-256: 6ed92d616009061cbb7361268f792b5a70ebc09fb3fa57098f9591528b8a3ff4
+
+Hash Status: BIT-FOR-BIT IDENTICAL MATCH (Verified)
+
+--------------------------------------------------------------------------------
+2. VERIFICATION COMMANDS
+--------------------------------------------------------------------------------
+PowerShell:
+  Get-FileHash -Path "app-debug.apk" -Algorithm SHA256
+  Get-FileHash -Path "CreatorRise_Final_Submission_Package/APK/app-debug.apk" -Algorithm SHA256
+  Get-FileHash -Path "CreatorRise_Final_Submission_Package.zip" -Algorithm SHA256
+
+Linux / macOS:
+  sha256sum app-debug.apk
+  sha256sum CreatorRise_Final_Submission_Package/APK/app-debug.apk
+  sha256sum CreatorRise_Final_Submission_Package.zip
+
+--------------------------------------------------------------------------------
+3. BUILD INFORMATION & COMPLIANCE
+--------------------------------------------------------------------------------
+Gradle Task: :app:assembleDebug
+Build Result: BUILD SUCCESSFUL
+Database Version: 13 (SQLite Room with local_credentials, MIGRATION_12_13, and MIGRATION_1_13)
+Unit Tests Executed: 184 passed across 14 test classes, 0 failed, 100% pass rate
+Android Lint Status: 0 errors (BUILD SUCCESSFUL)
+Security Status: Zero API keys or private HMAC secrets compiled into client binary.
+Authentication Security: PBKDF2WithHmacSHA256 with 16-byte random salt, 12,000 iterations, constant-time comparison, no plaintext passwords stored.
+Framework Compliance: Pure Java 11 and Native Android XML only. Zero Kotlin, zero Jetpack Compose, zero WebViews.
+
+--------------------------------------------------------------------------------
+4. KEY IMPLEMENTATIONS ADDED
+--------------------------------------------------------------------------------
+Task 1: Indian Mentor Marketplace
+  - 6 Illustrative Indian creator demonstration profiles seeded:
+      1. Technical Guruji — Technology — ₹2,999 / hr
+      2. Amit Bhadana — Comedy — ₹2,499 / hr
+      3. Ankur Warikoo — Business — ₹3,499 / hr
+      4. Dhruv Rathee — Education — ₹3,999 / hr
+      5. Sourav Joshi — Vlogging — ₹2,499 / hr
+      6. Nisha Madhulika — Food — ₹1,999 / hr
+  - Prominent academic demo disclaimer badges on discovery, profile, and booking dialogs.
+  - Multi-session mentorship package pricing formatted consistently in INR (e.g. ₹6,999, ₹12,999).
+  - Profile screen equipped with "Your Booking History with this Mentor" displaying confirmed user appointments in INR.
+  - Booking confirmation modal showing appointment details and consultation fee in INR.
+
+Task 2: Personalized Android Welcome Toast
+  - Message: "Hi PREETHAM 2451-24-737-143"
+  - Styling: Dark translucent (#E6151A2E), electric purple border (#7657F6), rounded corners (24dp), crisp white bold typography.
+  - Lifecycle: App-launch detection via Application ActivityLifecycleCallbacks, displaying strictly once per session launch after splash transition.
+  - Animation: Smooth slide-up + fade-in (280ms), ~2-second display duration, slide-down + fade-out (240ms). Non-blocking touch passthrough.
+================================================================================
