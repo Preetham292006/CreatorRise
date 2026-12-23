@@ -2,6 +2,12 @@
 
 > **AI-Powered Creator Development, Education, Mentorship and Social Media Growth Platform.**
 
+## 🚀 Live Interactive Demo (No Install Required)
+
+Try CreatorRise directly in your browser via Appetize.io:
+
+**[Launch Live Interactive Demo on Appetize.io](https://appetize.io/app/b_dhvsk2yvsra7ypbtuex3rc2egi)**
+
 ---
 
 ## 1. Project Overview & Identity
